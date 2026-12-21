@@ -1,0 +1,16 @@
+# FTAC 2024 (2nd FTAC), held with ICS 2024
+# source: http://aitech.ac.jp/~dslab/ftac2024/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@session Invited Talk 1 | Naoki Fujieda {Naoki Fujieda Dblpifxbahgb}
+@invited Networking low-cost FPGA SoC-based SDR radar stations for coastal area observation | Yasunori Osana {Yasunori Osana Dblpbgxeb}
+@session Design and Implementation | Yasutaka Wada {Yasutaka Wada Dblpacxcffj}
+A RISC-V Superscalar Processor Optimized for FPGA to Achieve High Operating Frequency | Noriaki Shimooka; Nesrine Berjab {Nesrine Berjab Dblpccixjahg}; Tomohiro Yoneda {Tomohiro Yoneda Dblpddxfaca}; Kenji Kise {Kenji Kise Dblpaaxdhih}
+Showing the Advantage of C2RTL by Comparing the Simulation Time with Verilog HDL in a RISC-V Processor Model | Yuta Takayasu; Yuji Yamada {Yuji Yamada Dblphgxfedj}; Noriaki Shimooka; Nesrine Berjab {Nesrine Berjab Dblpccixjahg}; Kenji Kise {Kenji Kise Dblpaaxdhih}
+AXI Slave Interface for Communications Between Synchronous and Asynchronous Circuits | Shogo Semba {Shogo Semba Dblpceexhggj}; Hiroshi Saito {Hiroshi Saito Dblpadxghbg}
+Accelerating Deep Learning Inference with Multiple FPGAs | Takumi Suzuki {Takumi Suzuki Dblpchjxaibb}; Ryohei Kobayashi; Norihisa Fujita {Norihisa Fujita Dblpbefxagaa}; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}
+@session Invited Talk 2 | Ryohei Kobayashi
+@invited Sparse-Sparse Matrix Multiplication Accelerator on FPGA featuring Distribute-Merge Product Dataflow | Thiem Van Chu {Thiem Van Chu Dblpbfdxagfg}
+@session Network | Nesrine Berjab {Nesrine Berjab Dblpccixjahg}
+Towards a Resource-efficient Network Offload Engine for FPGAs using eBPF/XDP | Yuji Yamada {Yuji Yamada Dblphgxfedj}; Kenji Kise {Kenji Kise Dblpaaxdhih}
+ACiS: Complex Processing in the Switch Fabric | Pouya Haghi {Pouya Haghi Dblpcgixbfab}; Anqi Guo {Anqi Guo Dblpcebxjjci}; Tong Geng {Tong Geng Dblpbiixffdb}; Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}; Martin Herbordt {Martin Herbordt Dblpihxdce}
+Preliminary Evaluation of Flow Control on the Inter-FPGA Communication Framework CIRCUS | Kaito Kitazume {Kaito Kitazume Dblpdjaxcfib}; Norihisa Fujita {Norihisa Fujita Dblpbefxagaa}; Ryohei Kobayashi; Taisuke Boku {Taisuke Boku Dblpcgxbdcd}

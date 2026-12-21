@@ -1,0 +1,3 @@
+# One row per edition of FTAC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2024	2	ics	June 4, 2024	Kyoto, Japan	http://aitech.ac.jp/~dslab/ftac2024/

@@ -1,0 +1,15 @@
+# One row per programme item of FTAC. Read by tools/import_items.py. edition: the year; the second edition of the same year is 2025b, the third 2025c.
+edition	kind	title	people	source
+2024	session	Invited Talk 1	Naoki Fujieda#85/10761	http://aitech.ac.jp/~dslab/ftac2024/
+2024	invited	Networking low-cost FPGA SoC-based SDR radar stations for coastal area observation	Yasunori Osana#16/41	http://aitech.ac.jp/~dslab/ftac2024/
+2024	session	Design and Implementation	Yasutaka Wada#02/2559	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	A RISC-V Superscalar Processor Optimized for FPGA to Achieve High Operating Frequency	Noriaki Shimooka#;Nesrine Berjab#228/9076;Tomohiro Yoneda#33/5020;Kenji Kise#00/3787	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	Showing the Advantage of C2RTL by Comparing the Simulation Time with Verilog HDL in a RISC-V Processor Model	Yuta Takayasu#;Yuji Yamada#76/5439;Noriaki Shimooka#;Nesrine Berjab#228/9076;Kenji Kise#00/3787	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	AXI Slave Interface for Communications Between Synchronous and Asynchronous Circuits	Shogo Semba#244/7669;Hiroshi Saito#03/6716	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	Accelerating Deep Learning Inference with Multiple FPGAs	Takumi Suzuki#279/0811;Ryohei Kobayashi#;Norihisa Fujita#145/0600;Taisuke Boku#26/1323	http://aitech.ac.jp/~dslab/ftac2024/
+2024	session	Invited Talk 2	Ryohei Kobayashi#	http://aitech.ac.jp/~dslab/ftac2024/
+2024	invited	Sparse-Sparse Matrix Multiplication Accelerator on FPGA featuring Distribute-Merge Product Dataflow	Thiem Van Chu#153/0656	http://aitech.ac.jp/~dslab/ftac2024/
+2024	session	Network	Nesrine Berjab#228/9076	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	Towards a Resource-efficient Network Offload Engine for FPGAs using eBPF/XDP	Yuji Yamada#76/5439;Kenji Kise#00/3787	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	ACiS: Complex Processing in the Switch Fabric	Pouya Haghi#268/1501;Anqi Guo#241/9928;Tong Geng#188/5531;Anthony Skjellum#40/6558;Martin Herbordt#87/324	http://aitech.ac.jp/~dslab/ftac2024/
+2024	paper	Preliminary Evaluation of Flow Control on the Inter-FPGA Communication Framework CIRCUS	Kaito Kitazume#390/2581;Norihisa Fujita#145/0600;Ryohei Kobayashi#;Taisuke Boku#26/1323	http://aitech.ac.jp/~dslab/ftac2024/
