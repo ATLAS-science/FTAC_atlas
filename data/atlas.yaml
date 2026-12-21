@@ -1,0 +1,21 @@
+# Settings of the FTAC atlas. Read by tools/build_atlas.py.
+id: ftac
+short: "FTAC"
+name: "Workshop on FPGA Technologies for Adaptive Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/FTAC_atlas
+site: https://zebozebo702.github.io/FTAC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at FTAC, the Workshop on FPGA Technologies for Adaptive Computing:
+  a workshop on FPGAs: chips whose circuit can be changed after they are made, so that one chip can become a special computer for each task. The second workshop met in 2024 with ICS in Kyoto. Where and when the first one met is not known yet.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from the programme of the workshop; its proceedings were given only to the participants.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the first workshop.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.
