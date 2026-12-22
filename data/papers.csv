@@ -1,14 +1,14 @@
-edition,year,kind,title,people,session,programme
-1,2024,session,Invited Talk 1,Naoki Fujieda,,ftac2024.txt
-1,2024,invited,Networking low-cost FPGA SoC-based SDR radar stations for coastal area observation,Yasunori Osana,Invited Talk 1,ftac2024.txt
-1,2024,session,Design and Implementation,Yasutaka Wada,,ftac2024.txt
-1,2024,paper,A RISC-V Superscalar Processor Optimized for FPGA to Achieve High Operating Frequency,Noriaki Shimooka; Nesrine Berjab; Tomohiro Yoneda; Kenji Kise,Design and Implementation,ftac2024.txt
-1,2024,paper,Showing the Advantage of C2RTL by Comparing the Simulation Time with Verilog HDL in a RISC-V Processor Model,Yuta Takayasu; Yuji Yamada; Noriaki Shimooka; Nesrine Berjab; Kenji Kise,Design and Implementation,ftac2024.txt
-1,2024,paper,AXI Slave Interface for Communications Between Synchronous and Asynchronous Circuits,Shogo Semba; Hiroshi Saito,Design and Implementation,ftac2024.txt
-1,2024,paper,Accelerating Deep Learning Inference with Multiple FPGAs,Takumi Suzuki; Ryohei Kobayashi; Norihisa Fujita; Taisuke Boku,Design and Implementation,ftac2024.txt
-1,2024,session,Invited Talk 2,Ryohei Kobayashi,,ftac2024.txt
-1,2024,invited,Sparse-Sparse Matrix Multiplication Accelerator on FPGA featuring Distribute-Merge Product Dataflow,Thiem Van Chu,Invited Talk 2,ftac2024.txt
-1,2024,session,Network,Nesrine Berjab,,ftac2024.txt
-1,2024,paper,Towards a Resource-efficient Network Offload Engine for FPGAs using eBPF/XDP,Yuji Yamada; Kenji Kise,Network,ftac2024.txt
-1,2024,paper,ACiS: Complex Processing in the Switch Fabric,Pouya Haghi; Anqi Guo; Tong Geng; Anthony Skjellum; Martin Herbordt,Network,ftac2024.txt
-1,2024,paper,Preliminary Evaluation of Flow Control on the Inter-FPGA Communication Framework CIRCUS,Kaito Kitazume; Norihisa Fujita; Ryohei Kobayashi; Taisuke Boku,Network,ftac2024.txt
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Invited Talk 1,Naoki Fujieda,,,ftac2024.txt
+1,2024,invited,Networking low-cost FPGA SoC-based SDR radar stations for coastal area observation,Yasunori Osana,Invited Talk 1,,ftac2024.txt
+1,2024,session,Design and Implementation,Yasutaka Wada,,,ftac2024.txt
+1,2024,paper,A RISC-V Superscalar Processor Optimized for FPGA to Achieve High Operating Frequency,Noriaki Shimooka; Nesrine Berjab; Tomohiro Yoneda; Kenji Kise,Design and Implementation,,ftac2024.txt
+1,2024,paper,Showing the Advantage of C2RTL by Comparing the Simulation Time with Verilog HDL in a RISC-V Processor Model,Yuta Takayasu; Yuji Yamada; Noriaki Shimooka; Nesrine Berjab; Kenji Kise,Design and Implementation,,ftac2024.txt
+1,2024,paper,AXI Slave Interface for Communications Between Synchronous and Asynchronous Circuits,Shogo Semba; Hiroshi Saito,Design and Implementation,,ftac2024.txt
+1,2024,paper,Accelerating Deep Learning Inference with Multiple FPGAs,Takumi Suzuki; Ryohei Kobayashi; Norihisa Fujita; Taisuke Boku,Design and Implementation,,ftac2024.txt
+1,2024,session,Invited Talk 2,Ryohei Kobayashi,,,ftac2024.txt
+1,2024,invited,Sparse-Sparse Matrix Multiplication Accelerator on FPGA featuring Distribute-Merge Product Dataflow,Thiem Van Chu,Invited Talk 2,,ftac2024.txt
+1,2024,session,Network,Nesrine Berjab,,,ftac2024.txt
+1,2024,paper,Towards a Resource-efficient Network Offload Engine for FPGAs using eBPF/XDP,Yuji Yamada; Kenji Kise,Network,,ftac2024.txt
+1,2024,paper,ACiS: Complex Processing in the Switch Fabric,Pouya Haghi; Anqi Guo; Tong Geng; Anthony Skjellum; Martin Herbordt,Network,,ftac2024.txt
+1,2024,paper,Preliminary Evaluation of Flow Control on the Inter-FPGA Communication Framework CIRCUS,Kaito Kitazume; Norihisa Fujita; Ryohei Kobayashi; Taisuke Boku,Network,,ftac2024.txt
