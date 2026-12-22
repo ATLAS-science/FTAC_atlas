@@ -1,6 +1,6 @@
 # FTAC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/FTAC_atlas/**
+**Open the atlas: https://atlas-science.github.io/FTAC_atlas/**
 
 A map of the people of **FTAC, the Workshop on FPGA Technologies for Adaptive Computing**: a workshop on FPGAs: chips whose circuit can be changed after they are made, so that one chip can become a special computer for each task.
 
